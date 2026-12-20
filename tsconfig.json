@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target":"ES2022", "lib":["ES2022","DOM","DOM.Iterable"],
+    "allowJs":true,"strict":true, "module":"ESNext","moduleResolution":"Bundler",
+    "allowSyntheticDefaultImports":true,"esModuleInterop":true,
+    "jsx":"react-jsx","resolveJsonModule":true,"noEmit":true,"skipLibCheck":true
+  },
+  "include":["src"]
+}

@@ -1,0 +1,7 @@
+node_modules/
+.build/
+.DS_Store
+.playwright-cli/
+output/playwright/
+*.blend1
+*.log

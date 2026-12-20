@@ -1,0 +1,29 @@
+{
+  "name": "model-d-instrument",
+  "version": "1.0.0",
+  "private": true,
+  "description":"An independent virtual-analog Model D instrument for macOS, VST3 and the browser",
+  "type":"module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --serve",
+    "check": "tsc --noEmit",
+    "test": "node tests/audio.mjs",
+    "test:ui": "node tests/browser.mjs",
+    "mac": "bash scripts/mac.sh",
+    "vst3": "bash scripts/vst3.sh"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "2.1.10",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "playwright": "1.66.0",
+    "tailwindcss": "4.1.16"
+  }
+}

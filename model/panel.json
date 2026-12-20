@@ -1,0 +1,27 @@
+{
+  "width": 1800, "height": 898,
+  "columns": [60,290,664,1097,1471,1677,1740],
+  "knobs": {
+    "tune":[169,191,29], "glide":[114,301,29], "mix":[225,301,29],
+    "freq2":[495,246,35], "freq3":[495,356,35],
+    "vol1":[717,136,29],"vol2":[717,246,29],"vol3":[717,356,29],
+    "external":[940,191,29],"noise":[940,301,29],
+    "cutoff":[1193,136,29],"emphasis":[1304,136,29],"contour":[1415,136,29],
+    "fAttack":[1193,245,29],"fDecay":[1304,245,29],"fSustain":[1415,245,29],
+    "aAttack":[1193,370,29],"aDecay":[1304,370,29],"aSustain":[1415,370,29],
+    "volume":[1527,136,29],"phones":[1527,356,29],"lfoRate":[86,620,24]
+  },
+  "selectors": {
+    "range1":[384,136],"wave1":[606,136],"range2":[384,246],"wave2":[606,246],"range3":[384,356],"wave3":[606,356]
+  },
+  "rockers": {
+    "sourceA":[114,379,"black"],"sourceB":[225,379,"black"],"oscMod":[290,191,"orange"],"osc3Ctrl":[314,356,"orange","v"],
+    "osc1":[830,136,"blue"],"extOn":[830,191,"blue"],"osc2":[830,246,"blue"],"noiseOn":[830,301,"blue"],"osc3":[830,356,"blue"],
+    "pink":[1022,301,"ivory","v"],"filterMod":[1097,136,"orange"],"track1":[1097,191,"orange"],"track2":[1097,246,"orange"],
+    "main":[1623,136,"blue"],"a440":[1527,246,"ivory"],"power":[1710,356,"black","v"],
+    "glideOn":[177,589,"ivory"],"decay":[177,644,"ivory"]
+  },
+  "wheels":{"bend":[94,749],"mod":[179,749]},
+  "lamp":[1710,276], "overload":[1022,191], "jack":[1623,356],
+  "keyboard":{"x":234,"y":556,"whiteWidth":58.61538461538461,"blackWidth":34,"blackHeight":185,"height":317,"firstNote":41,"count":44}
+}

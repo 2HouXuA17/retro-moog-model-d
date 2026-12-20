@@ -1,0 +1,28 @@
+Model D 使用说明
+
+打开方式
+双击「Model D.app」即可运行。离线网页可直接打开「Model D.html」。VST3 手动复制到 ~/Library/Audio/Plug-Ins/VST3/ 后重启宿主扫描。
+
+电脑键盘
+A W S E D F T G Y H U J K O L P ; ' ] \ 对应琴键。
+Z / X 切换八度。空格延音。反引号紧急停音。
+
+面板
+旋钮上下拖动。Shift 微调。滚轮调节。双击恢复默认。右键打开精确输入。
+点击试听播放当前音色的实时短句。录音按钮写入 24 位单声道 WAV。网页录音使用下载按钮，独立应用默认写入 ~/Music/Model D Recordings。
+
+MIDI
+网页从 MIDI 浮窗启用 Web MIDI。独立应用会列出 Core MIDI 输入设备。插件从宿主接收音符、力度、弯音、调制轮、延音和触后。常用 CC 包含 1 调制轮、5 滑音、7 音量、71 共振、74 截止频率。
+
+外部输入
+独立应用的外部音频输入需要在「演奏设置」里手动开启。未连接时 External Input 按原版的 normalled 设计回送主输出。使用麦克风或线路输入前请戴耳机并先调低 External 音量。插件侧链连接后会优先使用宿主侧链。
+
+交付边界
+这是独立开发的虚拟模拟实现，参照 2022 年版 Minimoog Model D 手册和公开面板布局。它没有经过实体 A/B，没有在用户的 Ableton Live 工程里实测，也没有声称能复制某台硬件的元件公差或物理键感。
+手册参考 https://cdn.inmusicbrands.com/Moog/Model%20D/Minimoog_Model_D_Manual.pdf
+
+构建
+npm run check
+npm test
+npm run test:ui
+npm run build

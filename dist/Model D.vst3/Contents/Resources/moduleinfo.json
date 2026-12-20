@@ -1,0 +1,32 @@
+{
+  "Name": "Model D",
+  "Version": "1.0.0",
+  "Factory Info": {
+    "Vendor": "Jeonpago",
+    "URL": "",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "E0998E154CB745F9AD61A47E46F1BD72",
+      "Category": "Audio Module Class",
+      "Name": "Model D",
+      "Vendor": "Jeonpago",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.1",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
