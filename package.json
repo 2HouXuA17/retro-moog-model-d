@@ -11,7 +11,14 @@
     "test": "node tests/audio.mjs",
     "test:ui": "node tests/browser.mjs",
     "mac": "bash scripts/mac.sh",
-    "vst3": "bash scripts/vst3.sh"
+    "vst3": "bash scripts/vst3.sh",
+    "808:build": "node tr808/build.mjs",
+    "808:check": "tsc -p tr808 && node tr808/dsp/test.mjs && node tr808/test-engine.mjs",
+    "808:test:ui": "node tr808/test-ui.mjs",
+    "808:demo": "node tr808/dsp/demo.mjs",
+    "808:mac": "npm run 808:build && bash tr808/app/mac.sh",
+    "808:vst3": "npm run 808:build && bash tr808/native/vst3.sh",
+    "808:package": "bash tr808/package.sh"
   },
   "dependencies": {
     "@phosphor-icons/react": "2.1.10",

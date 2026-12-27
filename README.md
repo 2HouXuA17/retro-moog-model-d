@@ -1,4 +1,8 @@
-# Model D
+# Model D 与 TR-808
+
+两个乐器分别构建，均可离线使用。TR-808 的 [独立应用](dist/TR-808.app)、[离线网页](dist/TR-808.html)、[VST3](dist/TR-808.vst3)、[试听](dist/TR-808%20-%20Demo.wav) 和 [可编辑 Blender 模型](dist/TR-808.blend) 见 [鼓机说明与构建步骤](tr808/README.md)。
+
+## Model D
 
 一款独立开发的虚拟模拟合成器，面板和 Blender 模型参考 2022 年版 Minimoog Model D。成品包含 macOS 独立应用、VST3 插件、离线网页和可编辑 Blender 工程。
 
